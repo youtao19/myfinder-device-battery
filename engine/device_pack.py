@@ -28,7 +28,7 @@ BRAND_PROVIDERS = frozenset((
     "razer", "audeze", "wlmouse", "mchose", "mchose_headset", "hyperx_alpha2", "hyperx_cloud3",
     "mchose_qhw_keyboard", "mchose_glw_keyboard",
     "mchose_by_keyboard",
-    "moondrop",
+    "moondrop", "misiom_scorpio",
     "sony_inzone", "mchose_k99v3", "mchose_v9pro2",
     "zhuaudio",
     "cherry",

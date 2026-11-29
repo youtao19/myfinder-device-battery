@@ -45,6 +45,7 @@ TABLES = {
     "mchose_v9pro2": ("PIDS",),
     "mchose_by_keyboard": ("PIDS",),
     "moondrop": ("PIDS",),
+    "misiom_scorpio": ("PIDS",),
     "sony_inzone": ("PIDS",),
     "zhuaudio": ("PIDS",),
     "g3m": ("PIDS",), "eweadn": ("PIDS",), "flydigi": ("PIDS",),
